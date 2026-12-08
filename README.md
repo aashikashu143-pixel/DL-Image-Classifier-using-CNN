@@ -228,7 +228,8 @@ Include classification report here
 
 
 ### New Sample Data Prediction
-Include your sample input and output here
+Thus,the development a convolutional neural network (CNN) classification model for the given dataset completed successfully.
+
 
 <img width="501" height="497" alt="image" src="https://github.com/user-attachments/assets/e2b94cd6-8daa-49b1-8fd3-83fa709b6002" />
 
